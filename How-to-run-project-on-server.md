@@ -12,8 +12,8 @@
 - npm install -g forever
 - npm install forever-mornitor --save
 
-sudo mongod
-forever start bin/www
+- sudo mongod
+- forever start bin/www
 
 - - - 
 
