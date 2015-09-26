@@ -21,7 +21,7 @@ forever start bin/www
 - npm install
 - npm install forever-mornitor --save
 - sudo mongod
-forever start bin/ww
+forever start bin/www
 
 만일 포트를 이미 쓰고 있다고 하면,
 cd bin -> vi www에서 port번호를 바꿔준다.
